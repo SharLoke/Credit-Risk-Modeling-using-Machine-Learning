@@ -1,0 +1,7 @@
+LendingClub Loan Data
+Key Features Used:
+
+int_rate (Interest Rate)
+annual_inc (Annual Income)
+dti (Debt-to-Income Ratio)
+loan_amnt, emp_length, home_ownership
