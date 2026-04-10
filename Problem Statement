@@ -1,0 +1,5 @@
+Financial institutions must assess borrower risk to reduce defaults while maintaining profitability. This project aims to:
+
+Predict whether a borrower will default
+Quantify default risk using probability estimates
+Simulate real-world lending decisions using a risk threshold
