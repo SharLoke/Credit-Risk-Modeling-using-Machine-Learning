@@ -1,0 +1,12 @@
+ Data Preprocessing
+Filtered relevant loan statuses (Fully Paid vs Charged Off)
+Handled missing values
+Encoded categorical variables using one-hot encoding
+Addressed class imbalance using weighted models
+ Models Implemented
+Logistic Regression (baseline)
+Random Forest
+XGBoost (primary model)
+ Evaluation Metrics
+ROC-AUC Score
+Probability-based predictions (PD estimation)
