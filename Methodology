@@ -1,12 +1,32 @@
- Data Preprocessing
-Filtered relevant loan statuses (Fully Paid vs Charged Off)
-Handled missing values
-Encoded categorical variables using one-hot encoding
-Addressed class imbalance using weighted models
- Models Implemented
-Logistic Regression (baseline)
-Random Forest
-XGBoost (primary model)
- Evaluation Metrics
-ROC-AUC Score
-Probability-based predictions (PD estimation)
+
+Methodology
+
+The pipeline follows standard industry practice for credit risk modeling:
+
+1. Data Preprocessing
+- Handling missing values and outliers
+- Encoding categorical variables
+- Feature scaling and normalization
+
+2. Exploratory Data Analysis (EDA)
+- Distribution analysis of borrower features
+- Default rate breakdowns across key segments
+- Correlation heatmaps and feature interactions
+
+3. Feature Engineering
+- Derived financial ratios
+- Weight of Evidence (WoE) encoding for categorical variables
+- Information Value (IV) for feature selection
+
+4. Model Training & Evaluation
+Multiple classifiers trained and benchmarked:
+- Logistic Regression (interpretable baseline)
+- Decision Tree
+- Random Forest
+- XGBoost / Gradient Boosting
+
+5. Model Evaluation Metrics
+- AUC-ROC — primary discrimination metric
+- Gini Coefficient — industry standard for scorecard models
+- KS Statistic — separation between good/bad borrowers
+- **Precision / Recall / F1 — threshold-dependent metrics
